@@ -8,14 +8,17 @@
 
 ## INF-01 — Initialize Repository
 
-**Status:** Implementation and code review completed.
+**Status:** Completed.
 
 | Item | Value |
 |---|---|
 | Initial commit | `214823f` |
 | Commit message | `chore: initialize Elias monorepo` |
+| Documentation commit | `e88cf0c` |
 | Branch | `main` |
-| Working tree | Verified clean after the initial commit |
+| Remote | `origin` — https://github.com/shlomo1839/Elias (private) |
+| Upstream | `origin/main` |
+| Synchronization | Verified: `main` up to date with `origin/main`, working tree clean |
 
 ### Completed work
 
@@ -29,6 +32,9 @@
 - Verified npm configuration.
 - Verified staged files and whitespace checks.
 - Created and verified the initial commit.
+- Created and reviewed the project status and decisions documents.
+- Created the private GitHub repository and pushed `main`.
+- Verified synchronization with `origin/main`.
 
 ## Development environment
 
@@ -44,6 +50,5 @@ Current local environment (not an architectural requirement):
 
 ## Current repository state
 
-- No GitHub remote has been configured.
 - Individual workspaces do not yet contain package manifests or source code.
 - No project dependencies have been installed.

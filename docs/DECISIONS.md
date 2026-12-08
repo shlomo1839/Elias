@@ -34,6 +34,12 @@ Record of project decisions. Accepted decisions apply until superseded by a new 
 - **Decision:** Keep `PRODUCT_SPEC.md`, `TECHNICAL_SPEC.md`, `DEVELOPMENT_PLAN.md` and `My_Finance_V1_Tasks.pdf` under `docs/` and preserve their contents.
 - **Rationale:** They are the project's source of truth. Clarifications and changes are recorded in separate documents such as this one.
 
+### DEC-007: Private GitHub repository
+
+- **Decision:** Host the Elias source code in a private GitHub repository.
+- **Rationale:** Maintain control over source code visibility, protect project documentation and intellectual property, and allow future collaboration through explicit access permissions.
+- **Security note:** Secrets and personal financial data must never be committed, regardless of repository visibility.
+
 ## Provisional
 
 ### Use `.gitkeep` for empty workspace directories
